@@ -1,0 +1,265 @@
+name: VulcanoManagement
+main: net.mathias.vulcanoManagement.VulcanoManagementPlugin
+version: 1.0
+api-version: "1.21"
+author: 6pyn
+description: Vulcano SMP Management Plugin
+
+commands:
+  wartungen:
+    description: Wartungsmodus verwalten
+    usage: /wartungen an|aus|add|info
+  jail:
+    description: Obsidian-Jail Strafe starten
+    usage: /jail NAME ANZAHL
+  unjail:
+    description: Obsidian-Jail beenden
+    usage: /unjail NAME
+  ban:
+    description: Bannt einen Spieler
+    usage: /ban NAME DAUER GRUND | /ban NAME [GRUND] | /ban help
+    aliases: [tempban]
+  unban:
+    description: Entbannt einen Spieler
+    usage: /unban NAME
+  banlist:
+    description: Zeigt alle aktiven Bans
+    usage: /banlist
+
+  mute:
+    description: Mutet einen Spieler
+    usage: /mute NAME DAUER GRUND
+  unmute:
+    description: Entmutet einen Spieler
+    usage: /unmute NAME
+  muteinfo:
+    description: Zeigt Mute-Infos
+    usage: /muteinfo NAME
+
+  kick:
+    description: Kickt einen Spieler
+    usage: /kick NAME GRUND
+
+  history:
+    description: Zeigt History eines Spielers
+    usage: /history NAME
+  warn:
+    description: Verwarnt einen Spieler
+    usage: /warn NAME GRUND
+
+  freeze:
+    description: Freeze/Unfreeze Spieler
+    usage: /freeze NAME
+
+  gm:
+    description: Gamemode ändern
+    usage: /gm 0/1/2/3
+  fly:
+    description: Fly togglen
+    usage: /fly
+  v:
+    description: Vanish togglen
+    usage: /v
+
+  staffchat:
+    description: Staffchat Toggle oder Nachricht
+    usage: /staffchat [MSG]
+    aliases: [sc]
+
+  clearchat:
+    description: Cleart den Chat
+    usage: /clearchat
+
+  seen:
+    description: Zeigt last seen Infos
+    usage: /seen NAME
+
+  invsee:
+    description: Inventar ansehen
+    usage: /invsee NAME
+  endersee:
+    description: Enderchest ansehen
+    usage: /endersee NAME
+
+  tp:
+    description: Teleport zu Spieler
+    usage: /tp NAME
+  tphere:
+    description: Spieler zu dir teleportieren
+    usage: /tphere NAME
+
+  punish:
+    description: Öffnet Punish GUI
+    usage: /punish NAME
+
+  report:
+    description: Report an Staff
+    usage: /report NAME GRUND
+  reports:
+    description: Reports Liste + GUI
+    usage: /reports [open|closed|all]
+
+  staffmode:
+    description: Staffmode togglen
+    usage: /staffmode
+
+  stafflist:
+    description: Zeigt online Staff
+    usage: /stafflist
+
+  check:
+    description: Quick check über einen Spieler (inkl. Notes)
+    usage: /check NAME
+  note:
+    description: Staff Notiz zu einem Spieler
+    usage: /note NAME TEXT
+  notes:
+    description: Zeigt alle Notes eines Spielers
+    usage: /notes NAME [page]
+
+  illegalscan:
+    description: Scannt Inventar auf illegale Items
+    usage: /illegalscan NAME
+
+  xraycheck:
+    description: Zeigt Xray Stats
+    usage: /xraycheck NAME
+
+  alts:
+    description: Zeigt Alt Accounts
+    usage: /alts NAME
+
+  slowchat:
+    description: Slowchat an/aus
+    usage: /slowchat <sekunden|off>
+
+  vlmhelp:
+    description: Zeigt alle Commands
+    usage: /vlmhelp [1-3]
+
+permissions:
+  vulcano.wartungen:
+    description: Darf den Wartungsmodus verwalten
+    default: op
+
+  vulcano.wartung.bypass:
+    description: Darf auch während Wartungen joinen
+    default: op
+  vulcano.jail:
+    default: op
+  vulcano.ban:
+    default: op
+  vulcano.unban:
+    default: op
+  vulcano.banlist:
+    default: op
+  vulcano.ban.bypass:
+    default: false
+
+  vulcano.mute:
+    default: op
+  vulcano.unmute:
+    default: op
+  vulcano.muteinfo:
+    default: op
+  vulcano.mute.bypass:
+    default: false
+
+  vulcano.kick:
+    default: op
+  vulcano.kick.bypass:
+    default: false
+
+  vulcano.history:
+    default: op
+  vulcano.warn:
+    default: op
+  vulcano.warn.bypass:
+    default: false
+
+  vulcano.freeze:
+    default: op
+  vulcano.freeze.bypass:
+    default: false
+
+  vulcano.gm:
+    default: op
+  vulcano.fly:
+    default: op
+
+  vulcano.vanish:
+    default: op
+  vulcano.vanish.see:
+    default: op
+
+  vulcano.staffchat:
+    default: op
+  vulcano.staffchat.see:
+    default: op
+
+  vulcano.clearchat:
+    default: op
+  vulcano.seen:
+    default: op
+
+  vulcano.invsee:
+    default: op
+  vulcano.endersee:
+    default: op
+
+  vulcano.tp:
+    default: op
+  vulcano.tphere:
+    default: op
+
+  #vulcano.punish:
+    #default: op
+
+  vulcano.report:
+    default: true
+  vulcano.reports.see:
+    default: op
+  vulcano.reports.close:
+    default: op
+  vulcano.reports.delete:
+    default: op
+
+  vulcano.jail.bypass:
+    default: false
+
+  vulcano.staffmode:
+    default: op
+
+  vulcano.stafflist:
+    default: op
+  vulcano.staff:
+    default: op
+
+  vulcano.check:
+    default: op
+  vulcano.note:
+    default: op
+  vulcano.notes:
+    default: op
+
+  vulcano.illegalscan:
+    default: op
+
+  vulcano.xraycheck:
+    default: op
+
+  vulcano.alts:
+    default: op
+  vulcano.altalert:
+    default: op
+
+  vulcano.slowchat:
+    default: op
+  vulcano.slowchat.bypass:
+    default: false
+
+  vulcano.combatlog.bypass:
+    default: op
+
+  vulcano.vlmhelp:
+    default: op

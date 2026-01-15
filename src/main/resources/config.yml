@@ -1,0 +1,84 @@
+prefix: "&7[&6&lVulcano&f&lSMP&7]&r "
+
+warns:
+  max: 3
+  auto-punish: "mute"
+  auto-duration: "10m"
+
+stafflist:
+  staff-permission: "vulcano.staff"
+
+jail:
+  world: "WorkInProgress"
+  x: -170
+  y: -51
+  z: 22
+  yaw: 41.85
+  pitch: 6.534
+  allowed-commands:
+    - "msg"
+    - "report"
+
+combatlog:
+  enabled: true
+  tag-seconds: 15
+  punishment: "kill"
+  tempban-duration: "5m"
+  blocked-commands:
+    - "spawn"
+    - "home"
+    - "rtp"
+    - "tpa"
+    - "tpaccept"
+    - "tpdeny"
+    - "tpahere"
+    - "sethome"
+    - "kit"
+    - "lobby"
+    - "warp"
+    - "fly"
+    - "god"
+    - "heal"
+    - "feed"
+    - "back"
+    - "back"
+
+slowchat:
+  default-seconds: 0
+
+discord:
+  enabled: false
+  webhook-url: "https://canary.discord.com/api/webhooks/kommtnoch"
+
+punish-gui:
+  durations:
+    - "10m"
+    - "30m"
+    - "1h"
+    - "6h"
+    - "1d"
+    - "7d"
+    - "perm"
+
+history:
+  max-per-player: 200
+
+illegal-items:
+  - "BEDROCK"
+  - "COMMAND_BLOCK"
+  - "BARRIER"
+  - "STRUCTURE_BLOCK"
+  - "END_PORTAL_FRAME"
+
+maintenance:
+  enabled: false
+  lines:
+    - "&8&m----------------------------------------"
+    - "&6&lVulcano&f&lSMP &8| &cWartungsarbeiten"
+    - ""
+    - "&7Der Server befindet sich aktuell in &cWartungen&7."
+    - "&7Bitte versuche es in einigen Minuten erneut."
+    - ""
+    - "&eDiscord: &fdiscord.gg/7RGfqhm9Mp"
+    - "&9Website: &fvulcanosmp.de"
+    - "&8&m----------------------------------------"
