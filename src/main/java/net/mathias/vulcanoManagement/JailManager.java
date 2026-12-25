@@ -142,7 +142,6 @@ public class JailManager {
         return jailed.contains(id);
     }
 
-    /** Für /jail list – Liste aller aktuell gejailten Spieler */
     public Set<UUID> getJailed() {
         return Collections.unmodifiableSet(jailed);
     }
