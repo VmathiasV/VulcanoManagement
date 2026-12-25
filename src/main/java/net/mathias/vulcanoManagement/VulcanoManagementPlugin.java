@@ -658,18 +658,7 @@ public class VulcanoManagementPlugin extends JavaPlugin implements Listener {
             jm.clearTask(id);
         }
 
-        /*
 
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-        ich setzte das obsidian mit jail setup add aber wenn ich dann mit meinem 2 acc das abbaue steht da immernoch 0/2
-
-
-         */
 
         Player online = t.getPlayer();
         if (online != null) {
